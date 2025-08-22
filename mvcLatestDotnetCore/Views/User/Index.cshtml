@@ -1,0 +1,25 @@
+﻿@model IEnumerable<mvcLatestDotnetCore.Models.User>
+
+<h2>User List</h2>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Username</th>
+            <th>Tenant ID</th>
+            <th>Tenant Name</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var user in Model)
+        {
+            <tr>
+                <td>@user.Id</td>
+                <td>@user.Username</td>
+                <td>@user.TenantId</td>
+                <td>@user.Tenant?.Name</td>
+            </tr>
+        }
+    </tbody>
+</table>
